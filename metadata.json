@@ -1,0 +1,11 @@
+{
+  "name": "FOX IMPOSTOR ELITE v3.0",
+  "description": "Dedução social de elite. Agora com Bio-ID (Câmera), IA Gemini 1.5 Pro e Ranking Global Reimagined.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "AI-Powered Content",
+    "Persistent Progression"
+  ]
+}
